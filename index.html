@@ -2,10 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover" />
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-  <meta http-equiv="Pragma" content="no-cache" />
-  <meta http-equiv="Expires" content="0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="version" content="1.1" />
   <title>ALESSIO GATTO // INTERACTIVE 3D CV v1.1</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1622,16 +1619,33 @@
       background: var(--neon-cyan);
       box-shadow: 0 0 8px var(--neon-cyan);
       transform: translate(-50%, -50%);
+      will-change: transform;
     }
   </style>
 
   <!-- Polyfill Import Maps for Older iPads (iPadOS < 16.4) & Older Android Phones (Chrome < 89) -->
-  <script async src="https://cdn.jsdelivr.net/npm/es-module-shims@2.8.4/dist/es-module-shims.js" crossorigin="anonymous"></script>
+  <script async src="https://cdn.jsdelivr.net/npm/es-module-shims@2.8.4/dist/es-module-shims.js" integrity="sha384-XCYz0V79m/Nex83lKvfhMD2R7JHcINUuKrEt+xEoNmakEsh354CNM0h2mNT7xJqq" crossorigin="anonymous"></script>
   <script type="importmap">
     {
       "imports": {
         "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
         "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+      },
+      "integrity": {
+        "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js": "sha384-T/E3B9AvPtLn5PKD7aTSFqizQcA4kHDfU0lub7u0fvM4w9BMGcSb3yI7r5LqMAMn",
+        "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.core.js": "sha384-drH6BueSlcvoXCwAqWkNJvXwu2Ax3mnGOmZnIXaomedIw+uXSP9Bf/XIUINgLUW+",
+        "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/postprocessing/EffectComposer.js": "sha384-9Rdp95mYHRj8gGxPz4TqkDaCUh8rd67b7V5slkjz7GA9uNXtykhptQdEPPOocbUn",
+        "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/postprocessing/RenderPass.js": "sha384-uXlYrFHzQTAiW5xsJFs0kB/Pym7jA0qunZ+aS1V25CJ1MjaKbgNQv5SjoEzNoa4F",
+        "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/postprocessing/UnrealBloomPass.js": "sha384-J699EvlO1FVuoaUhw+StnAgeSEEK6d2YjxWcmFt5WIQznsMXDgyfAY5Q4F7fhSgn",
+        "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/postprocessing/OutputPass.js": "sha384-3IFYrRLOw90S3gt5Xi3JVTJrETpklthjLSmnmeyqxQmh1knUIaGPwbRsk35kgNoW",
+        "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/environments/RoomEnvironment.js": "sha384-/H49oz0ZtMgJNgMZ+OhhuMuKBOsaiC3kY0/PZSvgJJXAOJJwmSBJjzlV5lJul3MB",
+        "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/utils/BufferGeometryUtils.js": "sha384-NArny884Zj3HwjLRjeY1kbfLZnAHIElzho3N71FW0eMGxxBT+QuLEiSnSgpSaBXh",
+        "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/postprocessing/Pass.js": "sha384-927X5fcqlqKPsXZV1w3tv5BZx797OXX3D/TDJk0FHwJd12z58B5aqS77g5LZoprI",
+        "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/postprocessing/ShaderPass.js": "sha384-0DjIyth2/18aCmCo4x7GEOqSJTu3uNx5ptRg+rlkZ7zs9MlNfUXVEhbUuzVzglaG",
+        "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/postprocessing/MaskPass.js": "sha384-5MFlCMNYgjI2KQDXH12DjwyKtWiXRsrFMMGKIP3pCQemWtt1INLwPKwZDF0TEKG9",
+        "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/shaders/CopyShader.js": "sha384-Hxod3deUgRexb42wOr+7J8ySu/QNr1oXlCfY9bivrSKBseng+R34eirHq/Rvvxee",
+        "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/shaders/LuminosityHighPassShader.js": "sha384-pJrfb1+CmauCtIjocA5YIJaosvBlTpTYBJLn6km9pktlMGoyTXhviuXjgzV2jcns",
+        "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/shaders/OutputShader.js": "sha384-7B5u2okAR4bArb4emcYnTiZPFpV3wPNvV3ZY9xre0xp3cNKs2TeaYiOyMDa/bDAi"
       }
     }
   </script>
@@ -1649,7 +1663,7 @@
       <span id="nfsmw-stage-tag" class="nfsmw-stage-tag">CV 01/06</span>
       <button id="btn-nfsmw-inspect" class="action-btn" disabled title="Park &amp; Inspect 3D Panel">🔍 INSPECT</button>
       <button id="btn-nfsmw-proceed" disabled>
-        <div class="nfsmw-btn-fill" id="nfsmw-btn-fill"></div>
+        <span class="nfsmw-btn-fill" id="nfsmw-btn-fill"></span>
         <span id="nfsmw-btn-text">LOCKING ON · 0.9s</span>
       </button>
     </div>
@@ -1674,7 +1688,7 @@
     <p id="fallback-msg">WebGL or the Three.js CDN module could not load. You can still view Alessio Gatto's complete interactive CV below or retry loading the 3D scene.</p>
     <div style="display:flex;gap:12px;">
       <button class="action-btn primary" id="btn-fallback-cv">📄 OPEN FULL CV</button>
-      <button class="action-btn" onclick="location.reload()">↻ RETRY 3D</button>
+      <button class="action-btn" id="btn-fallback-retry">↻ RETRY 3D</button>
     </div>
   </div>
 
@@ -1959,44 +1973,12 @@
       <div class="cv-grid">
         <div>
           <div class="cv-sec-title">Work Experience</div>
-          <div class="cv-item">
-            <h4>Texas Instruments Deutschland GmbH</h4>
-            <div class="meta">Application Developer · June 2022 – Present · Freising (Munich), Germany</div>
-            <p>• Reduced manual work by implementing multiple B2B &amp; internal automation projects benefiting developers and business users.<br>
-            • Developed and implemented an automated system for customs declarations in SAP for the new Product Distribution Center in Frankfurt, Germany, generating substantial long-term cost savings (millions of dollars).</p>
-          </div>
-          <div class="cv-item">
-            <h4>GrottiniLab S.r.l.</h4>
-            <div class="meta">Deep Learning Engineer · Sept. 2021 – Nov. 2021 · Porto Recanati, Italy</div>
-            <p>• Rewrote from scratch the Docker Container backend of GrottiniLab's Shelf Management App, achieving ~10x time performance gain using optimal algorithms and data structures.<br>
-            • Expanded product dataset to ~50,000 images and boosted CNN recognition accuracy.</p>
-          </div>
-          <div class="cv-item">
-            <h4>GrottiniLab S.r.l. (Internship)</h4>
-            <div class="meta">Deep Learning Engineer Intern · May 2021 – July 2021 · Porto Recanati, Italy</div>
-            <p>• Built a TensorFlow Convolutional Neural Network (Python) to recognize product EANs on retail shelves, outperforming legacy SIFT computer vision.<br>
-            • Photographed shelves, scanned barcodes, created &amp; labeled 30,000+ product images, and trained models on AWS SageMaker.</p>
-          </div>
+          <div id="cv-exp-list"></div>
         </div>
 
         <div>
           <div class="cv-sec-title">Education</div>
-          <div class="cv-item">
-            <h4>M.Sc. in Computing &amp; Automation Engineering</h4>
-            <div class="meta">UNIVPM (Marche Polytechnic University) · Mar. 2020 – Oct. 2021 · 110/110 Cum Laude</div>
-            <p>• <strong>Thesis:</strong> <em>Development of a neural network for automatic product recognition in the retail environment</em> (Prof. E. Frontoni, Dr. R. Pietrini, with GrottiniLab).<br>
-            • <strong>Key Coursework:</strong> Big Data Analytics, Data Science, Computer Vision &amp; Deep Learning, Advanced OOP, NoSQL Databases, Computer Graphics, Advanced Operations Research.</p>
-          </div>
-          <div class="cv-item">
-            <h4>B.Sc. in Computing &amp; Automation Engineering</h4>
-            <div class="meta">UNIVPM (Marche Polytechnic University) · Oct. 2016 – Feb. 2020 · Final Vote: 102/110</div>
-            <p>• <strong>Thesis:</strong> <em>Software development for imaging acquisition in a synthetic optical holographic system</em> (Supervisor: Dott. Andrea Di Donato).<br>
-            • <strong>Key Coursework:</strong> OOP, Data Structures &amp; Algorithms, SQL Databases, Operating Systems, Operations Research.</p>
-          </div>
-          <div class="cv-item">
-            <h4>Liceo Classico "Giacomo Leopardi"</h4>
-            <div class="meta">Classical Studies Diploma · July 2016 · Recanati (Macerata), Italy</div>
-          </div>
+          <div id="cv-edu-list"></div>
 
           <div class="cv-sec-title" style="margin-top:16px;">Core Technical Arsenal</div>
           <div class="cv-item">
@@ -2183,14 +2165,199 @@
         }
       }, 15000);
     })();
+    window.__CV_MILESTONES = [
+      {
+        id: 1, t: 0.135, category: 'education',
+        shortName: "Liceo Leopardi",
+        stage: "01 / 06 · HIGH SCHOOL",
+        date: "JULY 2016",
+        title: "Liceo Classico \"Giacomo Leopardi\"",
+        subtitle: "📍 Recanati (Macerata), Italy · Classical Studies Diploma",
+        modalHeading: "Liceo Classico \"Giacomo Leopardi\"",
+        modalMeta: "Classical Studies Diploma · July 2016 · Recanati (Macerata), Italy",
+        modalItems: [],
+        heroStat: "CLASSICAL STUDIES · ANALYTICAL FOUNDATIONS",
+        impact: "Built structured logic, critical thinking, and disciplined problem-solving before entering university engineering.",
+        color: "#ff9f1a", accent: 0xff9f1a,
+        signTop: "01 · HIGH SCHOOL", signMain: "LICEO CLASSICO LEOPARDI", signSub: "JULY 2016",
+        bullets: [
+          "Completed secondary school specializing in Classical Studies at Liceo Classico 'Giacomo Leopardi' in Recanati, Italy.",
+          "Built strong analytical discipline, structured argumentation, and foundational critical thinking before university engineering."
+        ],
+        tags: ["Classical Studies", "Structured Logic", "Recanati, Italy"]
+      },
+      {
+        id: 2, t: 0.285, category: 'education',
+        shortName: "B.Sc. UNIVPM",
+        stage: "02 / 06 · BACHELOR",
+        date: "OCT 2016 – FEB 2020",
+        title: "B.Sc. Computing & Automation Engineering",
+        subtitle: "📍 UNIVPM · Ancona, Italy · Final Vote: 102/110",
+        modalHeading: "B.Sc. in Computing & Automation Engineering",
+        modalMeta: "UNIVPM (Marche Polytechnic University) · Oct. 2016 – Feb. 2020 · Final Vote: 102/110",
+        modalItems: [
+          { label: "Thesis:", em: "Software development for imaging acquisition in a synthetic optical holographic system", tail: " (Supervisor: Dott. Andrea Di Donato)." },
+          { label: "Key Coursework:", text: "OOP, Data Structures & Algorithms, SQL Database Development, Operating Systems, Operations Research." }
+        ],
+        heroStat: "102 / 110 · OPTICAL HOLOGRAPHY THESIS",
+        impact: "Engineered imaging acquisition software for a synthetic optical holographic system alongside core CS & algorithms.",
+        color: "#00d2ff", accent: 0x00d2ff,
+        signTop: "02 · B.SC. DEGREE", signMain: "UNIVPM · BACHELOR (102/110)", signSub: "OCT 2016 – FEB 2020",
+        bullets: [
+          "Graduated with 102/110 in Computing & Automation Engineering at Marche Polytechnic University (UNIVPM), Ancona.",
+          "Thesis: 'Software development for imaging acquisition in a synthetic optical holographic system' (Supervisor: Dott. Andrea Di Donato).",
+          "Coursework: OOP, Data Structures & Algorithms, SQL Database Development, Operating Systems, Operations Research."
+        ],
+        tags: ["Algorithms & Data Structures", "OOP", "SQL", "Optical Holography", "Operating Systems"]
+      },
+      {
+        id: 3, t: 0.435, category: 'experience',
+        shortName: "GrottiniLab Intern",
+        stage: "03 / 06 · INTERNSHIP",
+        date: "MAY 2021 – JULY 2021",
+        title: "GrottiniLab S.r.l. — Deep Learning Intern",
+        subtitle: "📍 Porto Recanati, Italy · Retail Computer Vision",
+        modalHeading: "GrottiniLab S.r.l. (Internship)",
+        modalMeta: "Deep Learning Engineer Intern · May 2021 – July 2021 · Porto Recanati, Italy",
+        modalItems: [
+          { text: "Built a TensorFlow Convolutional Neural Network (Python) to recognize product EANs on retail shelves, outperforming legacy SIFT computer vision." },
+          { text: "Photographed shelves, scanned barcodes, created & labeled 30,000+ product images, and trained models on AWS SageMaker." }
+        ],
+        heroStat: "30,000+ LABELED IMAGES · TENSORFLOW CNN",
+        impact: "Built a retail shelf-recognition CNN on AWS SageMaker, outperforming legacy SIFT computer vision.",
+        color: "#00ff9d", accent: 0x00ff9d,
+        signTop: "03 · INTERNSHIP", signMain: "GROTTINILAB INTERNSHIP", signSub: "MAY 2021 – JULY 2021",
+        bullets: [
+          "Built a TensorFlow Convolutional Neural Network (Python) to recognize product EANs on shelves, outperforming legacy SIFT vision.",
+          "Created a 30,000+ labeled product image dataset from shelf photography & barcode scanning, trained on AWS SageMaker.",
+          "Integrated the CNN into GrottiniLab's Shelf Management ecosystem while collaborating closely with the engineering team."
+        ],
+        tags: ["TensorFlow", "Python", "CNN", "AWS SageMaker", "30K+ Dataset"]
+      },
+      {
+        id: 4, t: 0.585, category: 'education',
+        shortName: "M.Sc. UNIVPM",
+        stage: "04 / 06 · MASTER",
+        date: "MAR 2020 – OCT 2021",
+        title: "M.Sc. Computing & Automation Engineering",
+        subtitle: "📍 UNIVPM · Ancona, Italy · 110/110 Cum Laude",
+        modalHeading: "M.Sc. in Computing & Automation Engineering",
+        modalMeta: "UNIVPM (Marche Polytechnic University) · Mar. 2020 – Oct. 2021 · 110/110 Cum Laude",
+        modalItems: [
+          { label: "Thesis:", em: "Development of a neural network for automatic product recognition in the retail environment", tail: " (Prof. E. Frontoni, Dr. R. Pietrini, with GrottiniLab)." },
+          { label: "Key Coursework:", text: "Big Data Analytics, Data Science, Computer Vision & Deep Learning, Advanced OOP, NoSQL Databases, Computer Graphics, Advanced Operations Research." }
+        ],
+        heroStat: "110 / 110 CUM LAUDE · DEEP LEARNING THESIS",
+        impact: "Graduated with highest honors in Computing & Automation Engineering with retail neural-network research.",
+        color: "#c850ff", accent: 0xc850ff,
+        signTop: "04 · M.SC. DEGREE", signMain: "UNIVPM · 110 CUM LAUDE", signSub: "MAR 2020 – OCT 2021",
+        bullets: [
+          "Graduated with highest honors (110/110 Cum Laude) in Computing & Automation Engineering at UNIVPM.",
+          "Thesis: 'Development of a neural network for automatic product recognition in the retail environment' (Prof. E. Frontoni, Dr. R. Pietrini).",
+          "Coursework: Big Data Analytics, Data Science, Computer Vision & Deep Learning, Computer Graphics, NoSQL, Advanced OOP."
+        ],
+        tags: ["110/110 Cum Laude", "Deep Learning", "Big Data", "Computer Graphics", "NoSQL"]
+      },
+      {
+        id: 5, t: 0.735, category: 'experience',
+        shortName: "GrottiniLab Engineer",
+        stage: "05 / 06 · ENGINEER",
+        date: "SEPT 2021 – NOV 2021",
+        title: "GrottiniLab S.r.l. — Deep Learning Engineer",
+        subtitle: "📍 Porto Recanati, Italy · Backend Performance & AI",
+        modalHeading: "GrottiniLab S.r.l.",
+        modalMeta: "Deep Learning Engineer · Sept. 2021 – Nov. 2021 · Porto Recanati, Italy",
+        modalItems: [
+          { text: "Rewrote from scratch the Docker Container backend of GrottiniLab's Shelf Management App, achieving ~10x time performance gain using optimal algorithms and data structures." },
+          { text: "Expanded product dataset to ~50,000 images and boosted CNN recognition accuracy." }
+        ],
+        heroStat: "~10× FASTER DOCKER BACKEND · 50K+ IMAGES",
+        impact: "Rewrote the Shelf Management Docker backend from scratch for ~10× speedup & expanded the CNN dataset to ~50k images.",
+        color: "#ff2a85", accent: 0xff2a85,
+        signTop: "05 · FULL ENGINEER", signMain: "GROTTINILAB · 10X SPEEDUP", signSub: "SEPT 2021 – NOV 2021",
+        bullets: [
+          "Rewrote from scratch the Docker Container backend of GrottiniLab's Shelf Management App, achieving ~10x time performance gain using optimal algorithms and data structures.",
+          "Expanded the retail dataset to ~50,000 labeled images and boosted production neural network recognition accuracy."
+        ],
+        tags: ["10x Speedup", "Docker", "50K+ Images", "Algorithms", "Backend"]
+      },
+      {
+        id: 6, t: 0.885, category: 'experience',
+        shortName: "Texas Instruments",
+        stage: "06 / 06 · CURRENT ROLE",
+        date: "JUNE 2022 – PRESENT",
+        title: "Texas Instruments Deutschland GmbH",
+        subtitle: "📍 Freising (Munich), Germany · Application Developer",
+        modalHeading: "Texas Instruments Deutschland GmbH",
+        modalMeta: "Application Developer · June 2022 – Present · Freising (Munich), Germany",
+        modalItems: [
+          { text: "Reduced manual work by implementing multiple B2B & internal automation projects benefiting developers and business users." },
+          { text: "Developed and implemented an automated system for customs declarations in SAP for the new Product Distribution Center in Frankfurt, Germany, generating substantial long-term cost savings (millions of dollars)." }
+        ],
+        heroStat: "MILLIONS SAVED · SAP CUSTOMS AUTOMATION",
+        impact: "Architected automated SAP customs declarations for Frankfurt's new PDC, saving millions long-term alongside B2B automation.",
+        color: "#ffd32a", accent: 0xffd32a,
+        signTop: "06 · CURRENT ROLE", signMain: "TEXAS INSTRUMENTS", signSub: "JUNE 2022 – PRESENT",
+        bullets: [
+          "Improving B2B infrastructure and reducing manual work via multiple automation projects benefiting internal developers and business users.",
+          "Architected an automated SAP customs declaration system for Frankfurt's new Product Distribution Center, saving millions of dollars long-term.",
+          "Operating across Boomi, Java, Python, SQL, and enterprise BI platforms (Qlik Sense, Tableau, Microsoft Power BI)."
+        ],
+        tags: ["SAP Automation", "Multi-Million $ Savings", "Boomi B2B", "Qlik / Power BI", "Germany"]
+      }
+    ];
     (function () {
+      function renderModalCategory(containerId, category) {
+        var host = document.getElementById(containerId);
+        if (!host) return;
+        var items = window.__CV_MILESTONES.filter(function (m) { return m.category === category; })
+          .sort(function (a, b) { return b.id - a.id; });
+        items.forEach(function (m) {
+          var box = document.createElement('div');
+          box.className = 'cv-item';
+          var h4 = document.createElement('h4');
+          h4.textContent = m.modalHeading || m.title;
+          box.appendChild(h4);
+          var meta = document.createElement('div');
+          meta.className = 'meta';
+          meta.textContent = m.modalMeta || m.subtitle;
+          box.appendChild(meta);
+          if (m.modalItems && m.modalItems.length) {
+            var p = document.createElement('p');
+            m.modalItems.forEach(function (entry, idx) {
+              if (idx > 0) p.appendChild(document.createElement('br'));
+              p.appendChild(document.createTextNode('• '));
+              if (entry.label) {
+                var st = document.createElement('strong');
+                st.textContent = entry.label;
+                p.appendChild(st);
+                p.appendChild(document.createTextNode(' '));
+              }
+              if (entry.em) {
+                var em = document.createElement('em');
+                em.textContent = entry.em;
+                p.appendChild(em);
+              }
+              if (entry.text) p.appendChild(document.createTextNode(entry.text));
+              if (entry.tail) p.appendChild(document.createTextNode(entry.tail));
+            });
+            box.appendChild(p);
+          }
+          host.appendChild(box);
+        });
+      }
+      renderModalCategory('cv-exp-list', 'experience');
+      renderModalCategory('cv-edu-list', 'education');
+
       var modalEl = document.getElementById('cv-modal');
       window.__openCVModal = function () { if (modalEl) modalEl.classList.add('open'); };
       window.__closeCVModal = function () { if (modalEl) modalEl.classList.remove('open'); };
-      ['btn-fallback-cv', 'btn-rotate-cv', 'btn-mobile-cv'].forEach(function (id) {
+      ['btn-fallback-cv', 'btn-rotate-cv', 'btn-mobile-cv', 'btn-cv-modal', 'btn-pause-cv'].forEach(function (id) {
         var el = document.getElementById(id);
         if (el) el.addEventListener('click', function (e) { e.preventDefault(); window.__openCVModal(); });
       });
+      var retryEl = document.getElementById('btn-fallback-retry');
+      if (retryEl) retryEl.addEventListener('click', function () { window.location.reload(); });
       var closeEl = document.getElementById('btn-close-modal');
       if (closeEl) closeEl.addEventListener('click', function (e) { e.preventDefault(); window.__closeCVModal(); });
       if (modalEl) modalEl.addEventListener('click', function (e) { if (e.target === modalEl) window.__closeCVModal(); });
@@ -2247,7 +2414,7 @@
       gyro.braking = false;
       const dotEl = document.getElementById('gyro-steer-dot');
       if (dotEl) {
-        dotEl.style.left = '50%';
+        dotEl.style.transform = 'translate(-50%, -50%)';
         dotEl.style.background = '#00e5ff';
       }
       updateGyroUI();
@@ -2289,116 +2456,9 @@
     await yieldBootFrame(38, IS_TOUCH_UI ? 'Optimizing 3D Engine for Touch Device...' : 'Initializing WebGL & Studio Lighting...');
 
     // ============================================================================
-    // 1. CV MILESTONE DATA (DE-DUPLICATED & FAITHFUL TO Curriculum_vitae.pdf)
+    // 1. CV MILESTONE DATA (SINGLE SOURCE OF TRUTH: window.__CV_MILESTONES)
     // ============================================================================
-    const MILESTONES = [
-      {
-        id: 1, t: 0.135,
-        shortName: "Liceo Leopardi",
-        stage: "01 / 06 · HIGH SCHOOL",
-        date: "JULY 2016",
-        title: "Liceo Classico \"Giacomo Leopardi\"",
-        subtitle: "📍 Recanati (Macerata), Italy · Classical Studies Diploma",
-        heroStat: "CLASSICAL STUDIES · ANALYTICAL FOUNDATIONS",
-        impact: "Built structured logic, critical thinking, and disciplined problem-solving before entering university engineering.",
-        color: "#ff9f1a", accent: 0xff9f1a,
-        signTop: "01 · HIGH SCHOOL", signMain: "LICEO CLASSICO LEOPARDI", signSub: "JULY 2016",
-        bullets: [
-          "Completed secondary school specializing in Classical Studies at Liceo Classico 'Giacomo Leopardi' in Recanati, Italy.",
-          "Built strong analytical discipline, structured argumentation, and foundational critical thinking before university engineering."
-        ],
-        tags: ["Classical Studies", "Structured Logic", "Recanati, Italy"]
-      },
-      {
-        id: 2, t: 0.285,
-        shortName: "B.Sc. UNIVPM",
-        stage: "02 / 06 · BACHELOR",
-        date: "OCT 2016 – FEB 2020",
-        title: "B.Sc. Computing & Automation Engineering",
-        subtitle: "📍 UNIVPM · Ancona, Italy · Final Vote: 102/110",
-        heroStat: "102 / 110 · OPTICAL HOLOGRAPHY THESIS",
-        impact: "Engineered imaging acquisition software for a synthetic optical holographic system alongside core CS & algorithms.",
-        color: "#00d2ff", accent: 0x00d2ff,
-        signTop: "02 · B.SC. DEGREE", signMain: "UNIVPM · BACHELOR (102/110)", signSub: "OCT 2016 – FEB 2020",
-        bullets: [
-          "Graduated with 102/110 in Computing & Automation Engineering at Marche Polytechnic University (UNIVPM), Ancona.",
-          "Thesis: 'Software development for imaging acquisition in a synthetic optical holographic system' (Supervisor: Dott. Andrea Di Donato).",
-          "Coursework: OOP, Data Structures & Algorithms, SQL Database Development, Operating Systems, Operations Research."
-        ],
-        tags: ["Algorithms & Data Structures", "OOP", "SQL", "Optical Holography", "Operating Systems"]
-      },
-      {
-        id: 3, t: 0.435,
-        shortName: "GrottiniLab Intern",
-        stage: "03 / 06 · INTERNSHIP",
-        date: "MAY 2021 – JULY 2021",
-        title: "GrottiniLab S.r.l. — Deep Learning Intern",
-        subtitle: "📍 Porto Recanati, Italy · Retail Computer Vision",
-        heroStat: "30,000+ LABELED IMAGES · TENSORFLOW CNN",
-        impact: "Built a retail shelf-recognition CNN on AWS SageMaker, outperforming legacy SIFT computer vision.",
-        color: "#00ff9d", accent: 0x00ff9d,
-        signTop: "03 · INTERNSHIP", signMain: "GROTTINILAB INTERNSHIP", signSub: "MAY 2021 – JULY 2021",
-        bullets: [
-          "Built a TensorFlow Convolutional Neural Network (Python) to recognize product EANs on shelves, outperforming legacy SIFT vision.",
-          "Created a 30,000+ labeled product image dataset from shelf photography & barcode scanning, trained on AWS SageMaker.",
-          "Integrated the CNN into GrottiniLab's Shelf Management ecosystem while collaborating closely with the engineering team."
-        ],
-        tags: ["TensorFlow", "Python", "CNN", "AWS SageMaker", "30K+ Dataset"]
-      },
-      {
-        id: 4, t: 0.585,
-        shortName: "M.Sc. UNIVPM",
-        stage: "04 / 06 · MASTER",
-        date: "MAR 2020 – OCT 2021",
-        title: "M.Sc. Computing & Automation Engineering",
-        subtitle: "📍 UNIVPM · Ancona, Italy · 110/110 Cum Laude",
-        heroStat: "110 / 110 CUM LAUDE · DEEP LEARNING THESIS",
-        impact: "Graduated with highest honors in Computing & Automation Engineering with retail neural-network research.",
-        color: "#c850ff", accent: 0xc850ff,
-        signTop: "04 · M.SC. DEGREE", signMain: "UNIVPM · 110 CUM LAUDE", signSub: "MAR 2020 – OCT 2021",
-        bullets: [
-          "Graduated with highest honors (110/110 Cum Laude) in Computing & Automation Engineering at UNIVPM.",
-          "Thesis: 'Development of a neural network for automatic product recognition in the retail environment' (Prof. E. Frontoni, Dr. R. Pietrini).",
-          "Coursework: Big Data Analytics, Data Science, Computer Vision & Deep Learning, Computer Graphics, NoSQL, Advanced OOP."
-        ],
-        tags: ["110/110 Cum Laude", "Deep Learning", "Big Data", "Computer Graphics", "NoSQL"]
-      },
-      {
-        id: 5, t: 0.735,
-        shortName: "GrottiniLab Engineer",
-        stage: "05 / 06 · ENGINEER",
-        date: "SEPT 2021 – NOV 2021",
-        title: "GrottiniLab S.r.l. — Deep Learning Engineer",
-        subtitle: "📍 Porto Recanati, Italy · Backend Performance & AI",
-        heroStat: "~10× FASTER DOCKER BACKEND · 50K+ IMAGES",
-        impact: "Rewrote the Shelf Management Docker backend from scratch for ~10× speedup & expanded the CNN dataset to ~50k images.",
-        color: "#ff2a85", accent: 0xff2a85,
-        signTop: "05 · FULL ENGINEER", signMain: "GROTTINILAB · 10X SPEEDUP", signSub: "SEPT 2021 – NOV 2021",
-        bullets: [
-          "Rewrote from scratch the Docker Container backend of GrottiniLab's Shelf Management App, achieving ~10x time performance gain using optimal algorithms and data structures.",
-          "Expanded the retail dataset to ~50,000 labeled images and boosted production neural network recognition accuracy."
-        ],
-        tags: ["10x Speedup", "Docker", "50K+ Images", "Algorithms", "Backend"]
-      },
-      {
-        id: 6, t: 0.885,
-        shortName: "Texas Instruments",
-        stage: "06 / 06 · CURRENT ROLE",
-        date: "JUNE 2022 – PRESENT",
-        title: "Texas Instruments Deutschland GmbH",
-        subtitle: "📍 Freising (Munich), Germany · Application Developer",
-        heroStat: "MILLIONS SAVED · SAP CUSTOMS AUTOMATION",
-        impact: "Architected automated SAP customs declarations for Frankfurt's new PDC, saving millions long-term alongside B2B automation.",
-        color: "#ffd32a", accent: 0xffd32a,
-        signTop: "06 · CURRENT ROLE", signMain: "TEXAS INSTRUMENTS", signSub: "JUNE 2022 – PRESENT",
-        bullets: [
-          "Improving B2B infrastructure and reducing manual work via multiple automation projects benefiting internal developers and business users.",
-          "Architected an automated SAP customs declaration system for Frankfurt's new Product Distribution Center, saving millions of dollars long-term.",
-          "Operating across Boomi, Java, Python, SQL, and enterprise BI platforms (Qlik Sense, Tableau, Microsoft Power BI)."
-        ],
-        tags: ["SAP Automation", "Multi-Million $ Savings", "Boomi B2B", "Qlik / Power BI", "Germany"]
-      }
-    ];
+    const MILESTONES = window.__CV_MILESTONES || [];
 
     // ============================================================================
     // 2. SAFE PROCEDURAL WEB AUDIO ENGINE (MASTER GAIN + SOFT MUTE + FIRST-GESTURE UNLOCK)
@@ -2417,6 +2477,7 @@
         this.musicPaused = false;
         this.musicTimer = null;
         this.musicStep = 0;
+        this.musicNextTime = 0;
         this.unlocked = false;
       }
       unlock() {
@@ -2484,22 +2545,7 @@
         if (this.engineLpf) this.engineLpf.frequency.setTargetAtTime(200 + r * (isTurbo ? 1100 : 620), this.ctx.currentTime, 0.08);
       }
       tone(f1, f2, dur = 0.2, type = 'sine', vol = 0.14) {
-        if (!this.enabled || !this.unlock() || !this.ctx || !this.master) return;
-        const t = this.ctx.currentTime;
-        const o = this.ctx.createOscillator();
-        const g = this.ctx.createGain();
-        o.type = type;
-        o.frequency.setValueAtTime(f1, t);
-        o.frequency.exponentialRampToValueAtTime(Math.max(25, f2), t + dur);
-        g.gain.setValueAtTime(vol, t);
-        g.gain.exponentialRampToValueAtTime(0.001, t + dur);
-        o.connect(g);
-        g.connect(this.master);
-        o.onended = () => {
-          try { o.disconnect(); g.disconnect(); } catch (_e) {}
-        };
-        o.start(t);
-        o.stop(t + dur);
+        this.toneAt(0, f1, f2, dur, type, vol);
       }
       jump() { this.tone(180, 580, 0.22, 'sine', 0.14); }
       land() { this.tone(110, 42, 0.14, 'triangle', 0.16); }
@@ -2553,9 +2599,9 @@
         o.start(t);
         o.stop(t + dur + 0.02);
       }
-      playSeqNote(freq, dur, type, vol, lpfHz) {
+      playSeqNote(freq, dur, type, vol, lpfHz, startTime = this.ctx.currentTime) {
         if (!this.enabled || !this.musicEnabled || this.musicPaused || !this.ctx || !this.musicGain || this.ctx.state !== 'running') return;
-        const t = this.ctx.currentTime;
+        const t = Math.max(this.ctx.currentTime, startTime);
         const o = this.ctx.createOscillator();
         const g = this.ctx.createGain();
         const lpf = this.ctx.createBiquadFilter();
@@ -2584,16 +2630,23 @@
           [261.63, 329.63, 392.0, 523.25],
           [196.0, 246.94, 293.66, 392.0]
         ];
+        this.musicNextTime = this.ctx ? this.ctx.currentTime + 0.04 : 0;
         this.musicTimer = setInterval(() => {
           if (!this.enabled || !this.musicEnabled || this.musicPaused || !this.ctx || this.ctx.state !== 'running') return;
-          const step = this.musicStep % 64;
-          const bar = Math.floor(step / 16);
-          const rootBass = BASS[Math.floor(step / 8)];
-          this.playSeqNote(step % 2 === 0 ? rootBass : rootBass * 2, 0.115, 'sawtooth', step % 4 === 0 ? 0.34 : 0.20, 420);
-          const arp = ARPS[bar];
-          this.playSeqNote(arp[step % 4], 0.16, 'triangle', 0.14, 1800);
-          this.musicStep = (this.musicStep + 1) % 64;
-        }, 127);
+          if (this.musicNextTime < this.ctx.currentTime - 0.2) {
+            this.musicNextTime = this.ctx.currentTime + 0.03;
+          }
+          while (this.musicNextTime < this.ctx.currentTime + 0.14) {
+            const step = this.musicStep % 64;
+            const bar = Math.floor(step / 16);
+            const rootBass = BASS[Math.floor(step / 8)];
+            this.playSeqNote(step % 2 === 0 ? rootBass : rootBass * 2, 0.115, 'sawtooth', step % 4 === 0 ? 0.34 : 0.20, 420, this.musicNextTime);
+            const arp = ARPS[bar];
+            this.playSeqNote(arp[step % 4], 0.16, 'triangle', 0.14, 1800, this.musicNextTime);
+            this.musicStep = (this.musicStep + 1) % 64;
+            this.musicNextTime += 0.127;
+          }
+        }, 40);
       }
       stopMusicLoop() {
         if (this.musicTimer) {
@@ -4856,6 +4909,16 @@
           geos.push(g);
         }
         const merged = mergeGeometries(geos, false);
+        if (!merged) {
+          let firstMesh = null;
+          for (let i = 0; i < geos.length; i++) {
+            const fbMesh = new THREE.Mesh(geos[i], mat);
+            if (renderOrder) fbMesh.renderOrder = renderOrder;
+            visual.add(fbMesh);
+            if (!firstMesh) firstMesh = fbMesh;
+          }
+          return firstMesh;
+        }
         for (let i = 0; i < geos.length; i++) geos[i].dispose();
         const mesh = new THREE.Mesh(merged, mat);
         if (renderOrder) mesh.renderOrder = renderOrder;
@@ -5480,7 +5543,9 @@
       lastScore: -1,
       lastSkills: -1,
       lastComboVis: false,
-      lastGhostDeltaText: ''
+      lastGhostDeltaText: '',
+      lastGyroDotX: null,
+      lastGyroDotBrake: false
     };
 
     const rawKeys = { forward: false, backward: false, left: false, right: false, turbo: false };
@@ -5822,6 +5887,9 @@
       state.allStagesAwarded = false;
       state.completedFlipAxis = '';
       state.gear = 'N';
+      state.lastSpeedKmh = -1;
+      state.lastTurboPct = -1;
+      state.lastProgPct = -1;
       state.lastScore = -1;
       state.lastSkills = -1;
       state.lastComboVis = false;
@@ -6072,8 +6140,14 @@
     document.getElementById('focus-indicator').addEventListener('click', triggerFocusToggle);
     stepperCaptionEl.addEventListener('click', triggerFocusToggle);
     document.getElementById('btn-tour').addEventListener('click', () => {
+      if (state.mode === 'CUTSCENE' || state.mode === 'PAUSED' || state.mode === 'MODAL') return;
       dismissOnboarding();
-      state.mode = (state.mode === 'TOUR') ? 'PLAYING' : 'TOUR';
+      if (state.mode === 'FOCUSED') {
+        exitPanelFocus();
+        state.mode = 'TOUR';
+      } else {
+        state.mode = (state.mode === 'TOUR') ? 'PLAYING' : 'TOUR';
+      }
       updateFocusBtnUI();
       updateTourUI();
       if (state.mode === 'TOUR') showToast('🤖 GUIDED CV TOUR STARTED');
@@ -6173,8 +6247,6 @@
       state.returnToPauseOverlay = false;
       state.mode = 'MODAL';
     }
-    document.getElementById('btn-cv-modal').addEventListener('click', openCVModal);
-    document.getElementById('btn-pause-cv').addEventListener('click', openCVModal);
     const onDocClick = (e) => {
       const btn = e.target && e.target.closest ? e.target.closest('button') : null;
       if (btn && state.mode !== 'MODAL' && state.mode !== 'PAUSED') {
@@ -6259,11 +6331,6 @@
         const lin = THREE.MathUtils.clamp((gyro.smoothSteerDeg - Math.sign(gyro.smoothSteerDeg) * 2.2) / 14.8, -1, 1);
         gyro.steer = Math.sign(lin) * Math.pow(Math.abs(lin), 1.2);
       }
-
-      if (gyroDotEl) {
-        gyroDotEl.style.left = `${50 + gyro.steer * 44}%`;
-        gyroDotEl.style.background = gyro.braking ? '#ff2a85' : '#00e5ff';
-      }
     }
 
     async function enableGyroscope() {
@@ -6321,6 +6388,15 @@
       if (welcomeOverlay) welcomeOverlay.classList.remove('show');
       if (startTour) {
         dismissOnboarding();
+        if (state.mode === 'FOCUSED') {
+          exitPanelFocus();
+        } else if (state.mode === 'CUTSCENE') {
+          const nfEl = document.getElementById('nfsmw-overlay');
+          if (nfEl) nfEl.classList.remove('active', 'ready-click');
+          state.cutscenePanel = null;
+          state.cutsceneReady = false;
+          syncPanelOverlayDOM();
+        }
         state.mode = 'TOUR';
         updateFocusBtnUI();
         updateTourUI();
@@ -6658,7 +6734,7 @@
         }
       }
       if (e.code === 'Escape' || e.code === 'KeyP') {
-        setPaused(state.mode !== 'PAUSED');
+        if (!e.repeat) setPaused(state.mode !== 'PAUSED');
         return;
       }
       if (state.mode === 'CUTSCENE') {
@@ -6690,6 +6766,7 @@
         }
         if (!e.repeat) state.jumpBufferTimer = 0.14;
       }
+      if (e.repeat) return;
       if (e.code === 'KeyF') triggerFocusToggle();
       if (e.code === 'KeyC') {
         state.cameraMode = (state.cameraMode + 1) % 3;
@@ -8237,6 +8314,18 @@
       updateComboHUD(dt);
       if (frameCount % 3 === 0) drawMinimap();
 
+      if (gyro.active && gyroDotEl) {
+        const gxPx = +(gyro.steer * 28).toFixed(1);
+        if (state.lastGyroDotX !== gxPx) {
+          state.lastGyroDotX = gxPx;
+          gyroDotEl.style.transform = `translate(calc(-50% + ${gxPx}px), -50%)`;
+        }
+        if (state.lastGyroDotBrake !== gyro.braking) {
+          state.lastGyroDotBrake = gyro.braking;
+          gyroDotEl.style.background = gyro.braking ? '#ff2a85' : '#00e5ff';
+        }
+      }
+
       sfx.updateEngine(Math.min(1, absSpd / state.maxSpeed), isTurbo, true, rpmNorm);
 
       // Adaptive FPS Guard: in AUTO mode, ONLY disables Bloom if sustained FPS < 30 over 4.5s — NEVER drops Retina pixel resolution!
@@ -8373,7 +8462,8 @@
       window.removeEventListener('keyup', onKeyUp);
       window.removeEventListener('blur', onWindowBlur);
       window.removeEventListener('orientationchange', onOrientationChange);
-      window.removeEventListener('pagehide', disposeScene);
+      window.removeEventListener('pagehide', onPageHide);
+      window.removeEventListener('pageshow', onPageShow);
       document.removeEventListener('visibilitychange', onVisibilityChange);
       document.removeEventListener('click', onDocClick);
       renderer.domElement.removeEventListener('pointerdown', onCanvasPointerDown);
@@ -8444,7 +8534,25 @@
       });
       renderer.dispose();
     }
-    window.addEventListener('pagehide', disposeScene);
+    const onPageHide = (e) => {
+      if (e && e.persisted) {
+        renderer.setAnimationLoop(null);
+        clearAllKeys();
+        sfx.updateEngine(0, false, false);
+        sfx.setMusicPaused(true);
+        return;
+      }
+      disposeScene();
+    };
+    const onPageShow = (e) => {
+      if (e && e.persisted) {
+        sfx.setMusicPaused(state.mode === 'PAUSED' || state.mode === 'MODAL');
+        resetFrameTimer();
+        renderer.setAnimationLoop(animate);
+      }
+    };
+    window.addEventListener('pagehide', onPageHide);
+    window.addEventListener('pageshow', onPageShow);
 
     await yieldBootFrame(95, 'Pre-Warming Shaders & GPU Buffers...');
     prewarmGPUPipelines();
